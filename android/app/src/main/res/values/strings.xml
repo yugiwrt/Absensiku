@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Absensi Siswa SMPN 12 Singkawang</string>
+    <string name="title_activity_main">Absensi Siswa SMPN 12 Singkawang</string>
+    <string name="package_name">absensi.smpn12skw.webapp</string>
+    <string name="custom_url_scheme">absensi.smpn12skw.webapp</string>
+</resources>
